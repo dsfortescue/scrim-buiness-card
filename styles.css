@@ -1,0 +1,140 @@
+body {
+    margin: 20px;
+
+    font-family: roboto 'sans-serif';
+}
+
+.avatar {
+    width: 150px;
+    border-radius: 8px;
+}
+
+.card {
+    width: 380px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    background: #5f9458;
+    color: #e6caae;
+    border-bottom: 6px solid #323b24;
+    border-top: 0;
+    border-right: 1px solid #323b24;;
+    border-left: 0;
+    border-radius: 10px;
+    
+ }
+
+ 
+ 
+ .details {
+    display: flex;
+    flex-direction: column;
+    border: 1px dotted blu;
+}
+
+.details img {
+       width: 36px;  
+}
+
+.details h2 {
+    margin: 0;
+}
+
+.details h4 {
+    margin: 4px 0;
+}
+
+.details p {
+    margin-top: 6px ;
+    margin-bottom: auto;
+}
+
+
+.bugs {
+    display: flex;
+    justify-content: space-around;
+    border: solid dotted blue;
+    margin: auto 0;
+}
+ 
+ .follow-button {
+    background: #323b24;
+    color: #e6caae;
+    border: 0;
+    padding: 6px 10px;
+    border-radius: 5px;
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: 'Pokemon Solid', sans-serif;
+}
+
+.card button:focus {
+  outline: none;
+}
+
+.button-text {
+    transition: transform 0.3s ease;
+    transform: translateX(0);
+}
+
+.follow-button:hover{
+    background: #DB744A;
+    color: #323b24;
+}
+
+.follow-button:hover .button-text {
+    transform: translateX(-14px);
+    
+}
+
+.follow-button:hover .pokeball-icon {
+    right: 36px; 
+    opacity: 1;
+    animation: spin 1.5s linear infinite;
+    
+}
+
+.card button svg {
+    transform: translateX(100%);
+}
+
+.pokeball-icon {
+    position: absolute; 
+    right: -30px;
+    transition: all 0.3s ease;
+    opacity: 0;
+}
+ 
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
