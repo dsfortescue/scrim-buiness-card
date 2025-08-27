@@ -17,11 +17,7 @@ body {
     justify-content: space-around;
     background: #5f9458;
     color: #e6caae;
-    border-bottom: 6px solid #323b24;
-    border-top: 0;
-    border-right: 1px solid #323b24;;
-    border-left: 0;
-    border-radius: 10px;
+    box-shadow: 4px 2px 6px 1px black;
     
  }
 
@@ -90,12 +86,12 @@ body {
 }
 
 .follow-button:hover .button-text {
-    transform: translateX(-14px);
+    transform: translateX(-10px);
     
 }
 
 .follow-button:hover .pokeball-icon {
-    right: 36px; 
+    right: 18px; 
     opacity: 1;
     animation: spin 1.5s linear infinite;
     
